@@ -1,0 +1,8 @@
+{
+  "name": "sophia-sales",
+  "version": "1.0.0",
+  "description": "SOPHIA - Circuit de vente automatisé",
+  "dependencies": {
+    "nodemailer": "^6.9.9"
+  }
+}
